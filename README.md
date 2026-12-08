@@ -68,11 +68,11 @@
   <summary>⚡ Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. ❗️ Opened issue [#62](https://github.com/coryrylan/ngx-lite/issues/62) in [coryrylan/ngx-lite](https://github.com/coryrylan/ngx-lite)
-2. ❌ Closed PR [#24](https://github.com/nuhil/bangladesh-geocode/pull/24) in [nuhil/bangladesh-geocode](https://github.com/nuhil/bangladesh-geocode)
-3. 💪 Opened PR [#24](https://github.com/nuhil/bangladesh-geocode/pull/24) in [nuhil/bangladesh-geocode](https://github.com/nuhil/bangladesh-geocode)
-4. 🎉 Merged PR [#1](https://github.com/amitbd1508/bangladesh-geocode/pull/1) in [amitbd1508/bangladesh-geocode](https://github.com/amitbd1508/bangladesh-geocode)
-5. 💪 Opened PR [#1](https://github.com/amitbd1508/bangladesh-geocode/pull/1) in [amitbd1508/bangladesh-geocode](https://github.com/amitbd1508/bangladesh-geocode)
+1. 🎉 Merged PR [#1](https://github.com/amitbd1508/amitbd1508/pull/1) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
+2. 🗣 Commented on [#1](https://github.com/amitbd1508/amitbd1508/pull/1#issuecomment-7507355166) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
+3. ℹ️ Assigned PR [#1](https://github.com/amitbd1508/amitbd1508/pull/1) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
+4. 💪 Opened PR [#1](https://github.com/amitbd1508/amitbd1508/pull/1) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
+5. 💪 Opened PR [#8](https://github.com/amitbd1508/pi-pulse/pull/8) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
 <!--END_SECTION:activity-->
 
 </details>
