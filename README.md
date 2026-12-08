@@ -1,54 +1,50 @@
-### Hi there, I'm Amit - aka [amitbd1508][website] 👋
+<h1 align="center">Hi, I'm Amit Ghosh 👋</h1>
 
-[![Website](https://img.shields.io/website?label=ghosh-amit.com&style=for-the-badge&url=https%3A%2F%2Fwww.amitghosh.me)](https://www.ghosh-amit.com)
-[![Twitter Follow](https://img.shields.io/twitter/follow/amitbd1508?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/intent/follow?original_referer=https%3A%2F%2Fgithub.com%2Famitbd1508&screen_name=amitbd1508)
+<p align="center">
+  <b>Senior full-stack software engineer</b> · Java, Spring Boot and Angular<br />
+  Building investment-platform software at Fidelity Investments
+</p>
 
-## I'm a Developer, Student and Researcher!
-
-- 👯 I’m doing my masters in computer science and engineering 
-- 🌱 I’m currently learning microservice based architecture 🤣
-- 👯 I’m looking to collaborate with other engineers
-- 🥅 2022 Goals: Contribute more to Open Source projects
-
-### Spotify Playing 🎧
-
-[<img src="https://amitbd1508.vercel.app/api/spotify-playing" alt="amitbd1508 Spotify Playing" width="350" />](https://open.spotify.com/user/acdq4zdmwmawj35nenu4hikzu)
-
-### Connect with me:
-
-[<img align="left" alt="amitghosh.me" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-[<img align="left" alt="amitbd1508 | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="amitbd1508 | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="amitbd1508 | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="amitbd1508 | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-
-<br />
-
-### Languages and Tools:
-
-[<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />][webdevplaylist]
-[<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />][webdevplaylist]
-[<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />][cssplaylist]
-[<img align="left" alt="Sass" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sass/sass.png" />][cssplaylist]
-[<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />][jsplaylist]
-[<img align="left" alt="React" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />][reactplaylist]
-[<img align="left" alt="Gatsby" width="26px" src="https://raw.githubusercontent.com/github/explore/e94815998e4e0713912fed477a1f346ec04c3da2/topics/gatsby/gatsby.png" />][webdevplaylist]
-[<img align="left" alt="GraphQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/graphql/graphql.png" />][webdevplaylist]
-[<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />][webdevplaylist]
-[<img align="left" alt="Deno" width="26px" src="https://raw.githubusercontent.com/github/explore/361e2821e2dea67711cde99c9c40ed357061cf27/topics/deno/deno.png" />][webdevplaylist]
-[<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />][webdevplaylist]
-[<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />][webdevplaylist]
-[<img align="left" alt="MongoDB" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" />][webdevplaylist]
-[<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />][webdevplaylist]
-[<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />][webdevplaylist]
-[<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />][webdevplaylist]
-
-<br />
-<br />
+<p align="center">
+  <a href="https://amitghosh-portfolio.web.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-amitghosh--portfolio.web.app-DD0031?style=for-the-badge&logo=angular&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/amitbd1508"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-amitbd1508-0A66C2?style=for-the-badge" /></a>
+  <a href="https://scholar.google.com/citations?user=5dFM1w8AAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-6%20IEEE%20papers-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" /></a>
+  <a href="https://www.youtube.com/@amitbd1508"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-@amitbd1508-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="https://dev.to/amitbd1508"><img alt="dev.to" src="https://img.shields.io/badge/dev.to-amitbd1508-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" /></a>
+  <a href="https://x.com/amitbd1508"><img alt="X" src="https://img.shields.io/badge/X-@amitbd1508-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+</p>
 
 ---
 
-### 📺 Latest YouTube Videos
+### About me
+
+- 💼 Senior Full Stack Java Developer at **Fidelity Investments** (via KForce): Spring Boot microservices and Angular front ends.
+- 🧭 8+ years building web, mobile and backend systems, from healthcare apps for rural Bangladesh to enterprise Java platforms in the US.
+- 🎓 M.S. in Computer Science, Maharishi International University (2023) · B.Sc. in CSE, United International University (2018).
+- 📄 Former computer vision and robotics researcher with 6 IEEE papers, and lead software engineer on UIU's first Mars Rover team.
+- 🔭 On the side: **RoadGuard AI**, offline road-safety alerts running on a Raspberry Pi.
+- 🤖 My [portfolio site](https://amitghosh-portfolio.web.app) is Angular + Firebase, deployed on every push and co-maintained by AI coding agents.
+
+📬 The best way to reach me is through the [contact page](https://amitghosh-portfolio.web.app/contact) or [LinkedIn](https://www.linkedin.com/in/amitbd1508).
+
+### Tech I work with
+
+<p>
+  <img alt="Java, Spring, Kotlin, TypeScript, JavaScript, Python, Angular, React, Node.js, NestJS" src="https://skillicons.dev/icons?i=java,spring,kotlin,ts,js,py,angular,react,nodejs,nestjs&perline=10" /><br />
+  <img alt="Firebase, MongoDB, PostgreSQL, MySQL, Redis, Kafka, Docker, Kubernetes, AWS, Google Cloud" src="https://skillicons.dev/icons?i=firebase,mongodb,postgres,mysql,redis,kafka,docker,kubernetes,aws,gcp&perline=10" /><br />
+  <img alt="Jenkins, GitLab, GitHub Actions, Git, Android Studio, IntelliJ IDEA, Linux, Raspberry Pi, Arduino" src="https://skillicons.dev/icons?i=jenkins,gitlab,githubactions,git,androidstudio,idea,linux,raspberrypi,arduino&perline=10" />
+</p>
+
+### Explore
+
+- 🚀 [Projects and case studies](https://amitghosh-portfolio.web.app/projects)
+- 🧑‍💻 [Experience](https://amitghosh-portfolio.web.app/experience)
+- 🔬 [Research and publications](https://amitghosh-portfolio.web.app/research)
+- ✍️ [Posts and updates](https://amitghosh-portfolio.web.app/posts)
+
+---
+
+### 📺 Latest YouTube videos
 
 <!-- YOUTUBE:START -->
 - [demo](https://www.youtube.com/watch?v=QGhPa8AVwX4)
@@ -58,28 +54,19 @@
 - [June 21, 2026](https://www.youtube.com/shorts/WAlZhQJKrFE)
 <!-- YOUTUBE:END -->
 
-➡️ [more videos...](https://youtube.com/amitbd1508)
+➡️ [More videos](https://www.youtube.com/@amitbd1508)
 
----
-
-### 📕 Latest Blog Posts
+### 📕 Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
 - [Tic Tac Toe](https://dev.to/amitbd1508/tic-tac-toe-4b6l)
 <!-- BLOG-POST-LIST:END -->
 
-➡️ [more blog posts...](https://amitbd1508.com)
-
----
-
-<h5>Github Stats</h5>
-<img align="left" alt="amitbd1508's Github Stats" src="https://github-readme-stats.vercel.app/api?username=amitbd1508&show_icons=true&hide_border=true" />
-
----
+➡️ [More posts on dev.to](https://dev.to/amitbd1508) · [Posts on my site](https://amitghosh-portfolio.web.app/posts)
 
 <details>
-  <summary>:zap: Recent Github Activity</summary>
-  
+  <summary>⚡ Recent GitHub activity</summary>
+
 <!--START_SECTION:activity-->
 1. ❗️ Opened issue [#62](https://github.com/coryrylan/ngx-lite/issues/62) in [coryrylan/ngx-lite](https://github.com/coryrylan/ngx-lite)
 2. ❌ Closed PR [#24](https://github.com/nuhil/bangladesh-geocode/pull/24) in [nuhil/bangladesh-geocode](https://github.com/nuhil/bangladesh-geocode)
@@ -89,13 +76,3 @@
 <!--END_SECTION:activity-->
 
 </details>
-
-[website]: https://amitghosh.me
-[twitter]: https://twitter.com/amitbd1508
-[youtube]: https://youtube.com/amitbd1508
-[instagram]: https://instagram.com/amitbd1508
-[linkedin]: https://linkedin.com/in/amitbd1508
-[webdevplaylist]: https://www.youtube.com/playlist?list=PLkwxH9e_vrAJ0WbEsFA9W3I1W-g_BTsbt
-[jsplaylist]: https://www.youtube.com/playlist?list=PLkwxH9e_vrALRJKu7wfXby3MKeflhTu6B
-[cssplaylist]: https://www.youtube.com/playlist?list=PLkwxH9e_vrALSdvZuEh6gqQdmDoDIoqz4
-[reactplaylist]: https://www.youtube.com/playlist?list=PLkwxH9e_vrAK4TdffpxKY3QGyHCpxFcQ0
