@@ -68,11 +68,11 @@
   <summary>⚡ Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/amitbd1508/amitbd1508/pull/1) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
-2. 🗣 Commented on [#1](https://github.com/amitbd1508/amitbd1508/pull/1#issuecomment-7507355166) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
-3. ℹ️ Assigned PR [#1](https://github.com/amitbd1508/amitbd1508/pull/1) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
-4. 💪 Opened PR [#1](https://github.com/amitbd1508/amitbd1508/pull/1) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
-5. 💪 Opened PR [#8](https://github.com/amitbd1508/pi-pulse/pull/8) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
+1. 🗣 Commented on [#2](https://github.com/amitbd1508/amitbd1508/pull/2#issuecomment-7508440725) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
+2. ℹ️ Assigned PR [#2](https://github.com/amitbd1508/amitbd1508/pull/2) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
+3. 💪 Opened PR [#2](https://github.com/amitbd1508/amitbd1508/pull/2) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
+4. 🎉 Merged PR [#1](https://github.com/amitbd1508/amitbd1508/pull/1) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
+5. 🗣 Commented on [#1](https://github.com/amitbd1508/amitbd1508/pull/1#issuecomment-7507355166) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
 <!--END_SECTION:activity-->
 
 </details>
