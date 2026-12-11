@@ -68,11 +68,11 @@
   <summary>⚡ Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#9](https://github.com/amitbd1508/pi-pulse/pull/9) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
-2. ℹ️ Assigned PR [#2](https://github.com/amitbd1508/hermes-mcp-mac/pull/2) in [amitbd1508/hermes-mcp-mac](https://github.com/amitbd1508/hermes-mcp-mac)
-3. 💪 Opened PR [#2](https://github.com/amitbd1508/hermes-mcp-mac/pull/2) in [amitbd1508/hermes-mcp-mac](https://github.com/amitbd1508/hermes-mcp-mac)
-4. 💪 Opened PR [#9](https://github.com/amitbd1508/pi-pulse/pull/9) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
-5. 🎉 Merged PR [#8](https://github.com/amitbd1508/pi-pulse/pull/8) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
+1. 🎉 Merged PR [#11](https://github.com/amitbd1508/pi-pulse/pull/11) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
+2. 💪 Opened PR [#11](https://github.com/amitbd1508/pi-pulse/pull/11) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
+3. 🎉 Merged PR [#10](https://github.com/amitbd1508/pi-pulse/pull/10) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
+4. 💪 Opened PR [#10](https://github.com/amitbd1508/pi-pulse/pull/10) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
+5. 🎉 Merged PR [#9](https://github.com/amitbd1508/pi-pulse/pull/9) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
 <!--END_SECTION:activity-->
 
 </details>
