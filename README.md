@@ -68,11 +68,11 @@
   <summary>⚡ Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#12](https://github.com/amitbd1508/pi-pulse/pull/12) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
-2. 🎉 Merged PR [#11](https://github.com/amitbd1508/pi-pulse/pull/11) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
-3. 💪 Opened PR [#11](https://github.com/amitbd1508/pi-pulse/pull/11) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
-4. 🎉 Merged PR [#10](https://github.com/amitbd1508/pi-pulse/pull/10) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
-5. 💪 Opened PR [#10](https://github.com/amitbd1508/pi-pulse/pull/10) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
+1. 💪 Opened PR [#13](https://github.com/amitbd1508/pi-pulse/pull/13) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
+2. 🎉 Merged PR [#12](https://github.com/amitbd1508/pi-pulse/pull/12) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
+3. 💪 Opened PR [#12](https://github.com/amitbd1508/pi-pulse/pull/12) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
+4. 🎉 Merged PR [#11](https://github.com/amitbd1508/pi-pulse/pull/11) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
+5. 💪 Opened PR [#11](https://github.com/amitbd1508/pi-pulse/pull/11) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
 <!--END_SECTION:activity-->
 
 </details>
