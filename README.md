@@ -20,7 +20,7 @@
 
 - 💼 Senior Full Stack Java Developer at **Fidelity Investments** (via KForce): Spring Boot microservices and Angular front ends.
 - 🧭 8+ years building web, mobile and backend systems, from healthcare apps for rural Bangladesh to enterprise Java platforms in the US.
-- 🎓 M.S. in Computer Science, Maharishi International University (2023) · B.Sc. in CSE, United International University (2018).
+- 🎓 M.S. in Computer Science, Maharishi International University (April 2024) · B.Sc. in CSE, United International University (2018).
 - 📄 Former computer vision and robotics researcher with 6 IEEE papers, and lead software engineer on UIU's first Mars Rover team.
 - 🔭 On the side: **RoadGuard AI**, offline road-safety alerts running on a Raspberry Pi.
 - 🤖 My [portfolio site](https://amitghosh-portfolio.web.app) is Angular + Firebase, deployed on every push and co-maintained by AI coding agents.
