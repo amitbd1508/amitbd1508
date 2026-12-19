@@ -68,11 +68,11 @@
   <summary>⚡ Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/amitbd1508/amitbd1508/pull/2) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
-2. ℹ️ Reopened PR [#2](https://github.com/amitbd1508/amitbd1508/pull/2) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
-3. ❌ Closed PR [#2](https://github.com/amitbd1508/amitbd1508/pull/2) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
-4. ℹ️ Assigned PR [#3](https://github.com/amitbd1508/hermes-mcp-mac/pull/3) in [amitbd1508/hermes-mcp-mac](https://github.com/amitbd1508/hermes-mcp-mac)
-5. 💪 Opened PR [#3](https://github.com/amitbd1508/hermes-mcp-mac/pull/3) in [amitbd1508/hermes-mcp-mac](https://github.com/amitbd1508/hermes-mcp-mac)
+1. 💪 Opened PR [#14](https://github.com/amitbd1508/pi-pulse/pull/14) in [amitbd1508/pi-pulse](https://github.com/amitbd1508/pi-pulse)
+2. 🎉 Merged PR [#2](https://github.com/amitbd1508/amitbd1508/pull/2) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
+3. ℹ️ Reopened PR [#2](https://github.com/amitbd1508/amitbd1508/pull/2) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
+4. ❌ Closed PR [#2](https://github.com/amitbd1508/amitbd1508/pull/2) in [amitbd1508/amitbd1508](https://github.com/amitbd1508/amitbd1508)
+5. ℹ️ Assigned PR [#3](https://github.com/amitbd1508/hermes-mcp-mac/pull/3) in [amitbd1508/hermes-mcp-mac](https://github.com/amitbd1508/hermes-mcp-mac)
 <!--END_SECTION:activity-->
 
 </details>
