@@ -68,11 +68,11 @@
   <summary>⚡ Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#5](https://github.com/amitbd1508/hermes-mcp-mac/pull/5) in [amitbd1508/hermes-mcp-mac](https://github.com/amitbd1508/hermes-mcp-mac)
-2. 🎉 Merged PR [#4](https://github.com/amitbd1508/hermes-mcp-mac/pull/4) in [amitbd1508/hermes-mcp-mac](https://github.com/amitbd1508/hermes-mcp-mac)
-3. ℹ️ Assigned PR [#5](https://github.com/amitbd1508/hermes-mcp-mac/pull/5) in [amitbd1508/hermes-mcp-mac](https://github.com/amitbd1508/hermes-mcp-mac)
-4. 💪 Opened PR [#5](https://github.com/amitbd1508/hermes-mcp-mac/pull/5) in [amitbd1508/hermes-mcp-mac](https://github.com/amitbd1508/hermes-mcp-mac)
-5. ℹ️ Assigned PR [#4](https://github.com/amitbd1508/hermes-mcp-mac/pull/4) in [amitbd1508/hermes-mcp-mac](https://github.com/amitbd1508/hermes-mcp-mac)
+1. 🎉 Merged PR [#3](https://github.com/amitbd1508/trailvoice/pull/3) in [amitbd1508/trailvoice](https://github.com/amitbd1508/trailvoice)
+2. 💪 Opened PR [#3](https://github.com/amitbd1508/trailvoice/pull/3) in [amitbd1508/trailvoice](https://github.com/amitbd1508/trailvoice)
+3. 🎉 Merged PR [#2](https://github.com/amitbd1508/trailvoice/pull/2) in [amitbd1508/trailvoice](https://github.com/amitbd1508/trailvoice)
+4. 💪 Opened PR [#2](https://github.com/amitbd1508/trailvoice/pull/2) in [amitbd1508/trailvoice](https://github.com/amitbd1508/trailvoice)
+5. 🎉 Merged PR [#1](https://github.com/amitbd1508/trailvoice/pull/1) in [amitbd1508/trailvoice](https://github.com/amitbd1508/trailvoice)
 <!--END_SECTION:activity-->
 
 </details>
